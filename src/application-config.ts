@@ -11,8 +11,11 @@ export default defineApplication({
   displayName: APP_DISPLAY_NAME,
   description: APP_DESCRIPTION,
   logo: 'public/logo.svg',
+  galleryImages: ['public/gallery/mailboxes.png'],
   author: 'Votivigy LLC',
   category: 'Communication',
+  websiteUrl: 'https://github.com/VotivigyLLC/shared-mailbox',
+  issueReportUrl: 'https://github.com/VotivigyLLC/shared-mailbox/issues',
   serverVariables: {
     MICROSOFT_CLIENT_ID: {
       description: 'Application (client) ID of the Microsoft Entra app.',
